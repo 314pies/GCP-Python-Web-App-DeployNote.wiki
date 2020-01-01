@@ -1,8 +1,8 @@
 部屬一個python web app 的步驟大致如下:
 1. 使用Pycharm 完成開發一個 Flask(或其他框架的應該也可以) Web App
-2. 準備 app.yaml代表環境配置，用教學(https://cloud.google.com/appengine/docs/flexible/python/quickstart)裡預設的就夠了
+2. 準備 app.yaml代表環境配置，用教學(https://cloud.google.com/appengine/docs/flexible/python/quickstart) 裡預設的就夠了
 
- app.yaml
+ 預設 app.yaml
  ```
  runtime: python
  env: flex
