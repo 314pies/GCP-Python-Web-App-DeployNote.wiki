@@ -2,17 +2,27 @@
 1. 使用Pycharm 完成開發一個 Flask(或其他框架的應該也可以) Web App
 2. 準備 app.yaml代表環境配置，用教學(https://cloud.google.com/appengine/docs/flexible/python/quickstart)裡預設的就夠了
 
-app.yaml
-```
-runtime: python
-env: flex
-entrypoint: gunicorn -b :$PORT main:app
+ app.yaml
+ ```
+ runtime: python
+ env: flex
+ entrypoint: gunicorn -b :$PORT main:app
 
-runtime_config:
-  python_version: 3
+ runtime_config:
+   python_version: 3
 ```
 3. 準備 requirements.txt 代表需要的套件，在pycharm 下的 console 執行以下指令即會自動生成
 > pip freeze > requirements.txt 
 
-4. 照著 [https://youtu.be/j_zD8jfVQJ4](https://youtu.be/j_zD8jfVQJ4) 裡的步驟做，
+4. 將專案放到github上
+
+5. 照著 [https://youtu.be/j_zD8jfVQJ4](https://youtu.be/j_zD8jfVQJ4) 裡的步驟做，省略掉"pip install -t lib -r requirements.txt" 這個指令 (上個步驟的"pip freeze > requirements.txt" 指令生成的比較完整)
+
+6. 第一次跑會比較久，大概 10 分鐘內會結束。 第二次就快多了。
+
+7. 若web-app執行結果和本地不同有問題，使用(https://cloud.google.com/appengine/docs/flexible/python/debugging-an-instance)提供的方式連線到 container 看 log 除錯。
+```
+sudo docker ps // 列出所有的 container
+sudo docker logs [CONTAINER-NAME] // 查看log
+```
 
