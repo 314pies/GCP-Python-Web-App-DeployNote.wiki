@@ -12,7 +12,7 @@ app.yaml代表環境配置，用教學(https://cloud.google.com/appengine/docs/f
  runtime_config:
    python_version: 3
 ```
-3. 準備 requirements.txt 代表需要的套件，在pycharm 下的 console 執行以下指令即會自動生成
+3. 準備 requirements.txt，代表需要的套件，在pycharm 下的 console 執行以下指令即會自動生成
 > pip freeze > requirements.txt 
 
 4. 將專案放到github上
