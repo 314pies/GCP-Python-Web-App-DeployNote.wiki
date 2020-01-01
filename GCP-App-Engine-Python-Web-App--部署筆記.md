@@ -28,3 +28,5 @@ sudo docker logs [CONTAINER-NAME] // 查看log
 ```
 
 Demo: https://tw-lottery-statistic.appspot.com/
+Demo Gitgub: https://github.com/314pies/Taiwan-receipt-lottery-statistic
+
