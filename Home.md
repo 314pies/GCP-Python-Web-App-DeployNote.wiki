@@ -27,3 +27,4 @@ sudo docker ps // 列出所有的 container
 sudo docker logs [CONTAINER-NAME] // 查看log
 ```
 
+Demo: https://tw-lottery-statistic.appspot.com/
