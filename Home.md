@@ -22,7 +22,7 @@ app.yaml代表執行環境配置，用教學(https://cloud.google.com/appengine/
 
 6. 第一次跑會比較久，大概 10 分鐘內會結束。 第二次就快多了。
 
-7. 若web-app執行結果和本地不同有問題，使用(https://cloud.google.com/appengine/docs/flexible/python/debugging-an-instance)提供的方式連線到 container 看 log 除錯。
+7. 若web-app執行結果和本地不同有問題，使用(https://cloud.google.com/appengine/docs/flexible/python/debugging-an-instance) 。提供的方式連線到 container 看 log 除錯。
 ```
 sudo docker ps // 列出所有的 container
 sudo docker logs [CONTAINER-NAME] // 查看log
