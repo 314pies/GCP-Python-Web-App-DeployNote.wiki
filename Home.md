@@ -27,7 +27,7 @@ app.yaml代表執行環境配置，用教學(https://cloud.google.com/appengine/
 sudo docker ps // 列出所有的 container
 sudo docker logs [CONTAINER-NAME] // 查看log
 ```
-8. 後續更新，若是使用第 5 點方法(使用GCP Console ```git clone``` 專案 到gcp上)，要更新 web-app 時，只要使用GCP的網頁console，再用```git pull``` 把 repository更新下來，再呼叫 ```gcloud app deploy``` 就能更新web-app了
+8. 後續更新，若是使用第 5 點方法(使用GCP Console ```git clone``` 專案 到gcp上)部屬的話，要更新 web-app 時，只要使用GCP的網頁console，再用```git pull``` 把 repository更新下來，再呼叫 ```gcloud app deploy``` 就能更新web-app了
 
 Demo: https://tw-lottery-statistic.appspot.com/
 
