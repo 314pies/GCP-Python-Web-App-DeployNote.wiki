@@ -33,3 +33,6 @@ Demo: https://tw-lottery-statistic.appspot.com/
 
 Github: https://github.com/314pies/Taiwan-receipt-lottery-statistic
 
+Extra Bits:
+更新部署後，.css 檔沒更新問題
+https://stackoverflow.com/questions/2783082/css-file-not-updating-on-deploy-google-appengine
