@@ -18,7 +18,7 @@ app.yaml代表執行環境配置，用教學(https://cloud.google.com/appengine/
 
 4. 將專案放到github上
 
-5. 照著 [https://youtu.be/j_zD8jfVQJ4](https://youtu.be/j_zD8jfVQJ4) 裡的步驟做，省略掉"pip install -t lib -r requirements.txt" 這個指令 (上個步驟的"pip freeze > requirements.txt" 指令生成的比較完整)
+5. 照著 [https://youtu.be/j_zD8jfVQJ4](https://youtu.be/j_zD8jfVQJ4) 裡的步驟做，省略掉"pip install -t lib -r requirements.txt" 這個指令
 
 6. 第一次跑會比較久，大概 10 分鐘內會結束。 第二次就快多了。
 
