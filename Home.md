@@ -1,4 +1,4 @@
-# GCP App Engine Python Web App 布署筆記
+# GCP App Engine Python Web App 布署速記
 部屬一個python web app 的步驟大致如下:
 1. 使用Pycharm 完成開發一個 Flask(或其他框架的應該也可以) Web App
 2. 準備app.yaml 和  requirements.txt ，這兩個是在Google App Engine環境執行必備的檔案。
