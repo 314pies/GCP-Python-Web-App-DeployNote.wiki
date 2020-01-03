@@ -24,6 +24,7 @@ sudo docker logs [CONTAINER-NAME] // 查看log
 ```
 8. 後續更新，若是使用第 5 點方法(使用GCP Console ```git clone``` 專案 到gcp上)部屬的話，要更新 web-app 時，只要使用GCP的網頁console，用```git pull``` 把 repository更新下來，再呼叫 ```gcloud app deploy --[要取代掉的版本號]``` 就能更新web-app了。
 
+
 Demo: https://tw-lottery-statistic.appspot.com/
 
 Github: https://github.com/314pies/Taiwan-receipt-lottery-statistic
@@ -31,3 +32,6 @@ Github: https://github.com/314pies/Taiwan-receipt-lottery-statistic
 部署新版本後，.css檔沒更新問題  
 https://stackoverflow.com/questions/2783082/css-file-not-updating-on-deploy-google-appengine
 https://cloud.google.com/appengine/docs/standard/php/getting-started/serving-static-files
+
+Pricing-of-google-app-engine-flexible-env-a-500-lesson：
+https://stackoverflow.com/questions/47125661/pricing-of-google-app-engine-flexible-env-a-500-lesson
