@@ -23,6 +23,7 @@ sudo docker ps // 列出所有的 container
 sudo docker logs [CONTAINER-NAME] // 查看log
 ```
 8. 後續更新，若是使用第 5 點方法(使用GCP Console ```git clone``` 專案 到gcp上)部屬的話，要更新 web-app 時，只要使用GCP的網頁console，用```git pull``` 把 repository更新下來，再呼叫 ```gcloud app deploy --[要取代掉的版本號]``` 就能更新web-app了。
+註：若是更新的不同的版本號，記得要把舊的版本給停掉，詳請閱: [Pricing-of-google-app-engine-flexible-env-a-500-lesson](https://stackoverflow.com/questions/47125661/pricing-of-google-app-engine-flexible-env-a-500-lesson)
 
 
 Demo: https://tw-lottery-statistic.appspot.com/
