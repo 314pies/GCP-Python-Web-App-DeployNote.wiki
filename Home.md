@@ -2,16 +2,11 @@
 部屬一個python web app 的步驟大致如下:
 1. 使用Pycharm 完成開發一個 Flask(或其他框架的應該也可以) Web App
 2. 準備app.yaml 和  requirements.txt ，這兩個是在Google App Engine環境執行必備的檔案。
-app.yaml代表執行環境配置，用教學(https://cloud.google.com/appengine/docs/flexible/python/quickstart) 裡預設的就夠了
+app.yaml代表執行環境配置，用教學(https://cloud.google.com/appengine/docs/standard/python3/quickstart) 裡預設的就夠了
 
  預設 app.yaml
  ```
- runtime: python
- env: flex
- entrypoint: gunicorn -b :$PORT main:app
-
- runtime_config:
-   python_version: 3
+ runtime: python37
 ```
 3. 準備 requirements.txt，代表需要的套件，在pycharm 下的 console 執行以下指令即會自動生成
 > pip freeze > requirements.txt 
