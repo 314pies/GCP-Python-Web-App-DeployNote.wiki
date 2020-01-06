@@ -36,3 +36,7 @@ https://cloud.google.com/appengine/docs/standard/php/getting-started/serving-sta
 
 Pricing-of-google-app-engine-flexible-env-a-500-lesson：
 https://stackoverflow.com/questions/47125661/pricing-of-google-app-engine-flexible-env-a-500-lesson
+
+gae-runtimes/python37_app_builder:python37... 問題：
+https://stackoverflow.com/questions/52176949/cannot-deploy-app-engine-python-3-after-cleanup-cloud-storage-containers-images
+我把resource->storage -> 下面的'值區'都刪掉後，再重新deploy 一次就正常了
